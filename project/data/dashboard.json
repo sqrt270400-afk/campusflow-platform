@@ -1,0 +1,38 @@
+{
+  "summary": {},
+  "suggestions": [],
+  "workorders": [],
+  "routes": [
+    {
+      "id": "ROUTE-01",
+      "source_site_id": "SITE-03",
+      "target_site_id": "SITE-04",
+      "is_open": true
+    },
+    {
+      "id": "ROUTE-02",
+      "source_site_id": "SITE-07",
+      "target_site_id": "SITE-08",
+      "is_open": true
+    },
+    {
+      "id": "ROUTE-03",
+      "source_site_id": "SITE-01",
+      "target_site_id": "SITE-02",
+      "is_open": true
+    }
+  ],
+  "events": [],
+  "bus_lines": [
+    {
+      "id": "B1",
+      "name": "校园环线 1",
+      "load_rate": 0.68
+    },
+    {
+      "id": "B2",
+      "name": "校园环线 2",
+      "load_rate": 0.43
+    }
+  ]
+}

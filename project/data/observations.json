@@ -1,0 +1,71 @@
+[
+  {
+    "id": "OBS-DEMO-001",
+    "site_id": "SITE-01",
+    "count": 82,
+    "processing_method": "SIMULATED",
+    "source_label": "SIMULATED",
+    "confidence": 0.91,
+    "quality_status": "VALID",
+    "observed_at": "2026-11-22T07:58:00Z",
+    "detections": []
+  },
+  {
+    "id": "OBS-DEMO-002",
+    "site_id": "SITE-03",
+    "count": 113,
+    "processing_method": "MANUAL",
+    "source_label": "SIMULATED",
+    "confidence": 0.96,
+    "quality_status": "VALID",
+    "observed_at": "2026-11-22T07:56:00Z",
+    "calibrated_count": 115,
+    "calibration_history": [
+      {
+        "calibrated_count": 115,
+        "reason": "入口遮挡区域人工复核"
+      }
+    ]
+  },
+  {
+    "id": "OBS-DEMO-003",
+    "site_id": "SITE-04",
+    "count": 31,
+    "processing_method": "SIMULATED",
+    "source_label": "SIMULATED",
+    "confidence": 0.73,
+    "quality_status": "STALE",
+    "observed_at": "2026-11-22T07:42:00Z",
+    "detections": []
+  },
+  {
+    "id": "OBS-DEMO-004",
+    "site_id": "SITE-06",
+    "count": 44,
+    "processing_method": "MANUAL",
+    "source_label": "SIMULATED",
+    "confidence": 0.89,
+    "quality_status": "VALID",
+    "observed_at": "2026-11-22T07:51:00Z"
+  },
+  {
+    "id": "OBS-DEMO-005",
+    "site_id": "SITE-07",
+    "count": 90,
+    "processing_method": "SIMULATED",
+    "source_label": "SIMULATED",
+    "confidence": 0.93,
+    "quality_status": "VALID",
+    "observed_at": "2026-11-22T07:54:00Z"
+  },
+  {
+    "id": "OBS-DEMO-006",
+    "site_id": "SITE-08",
+    "count": 24,
+    "processing_method": "SIMULATED",
+    "source_label": "SIMULATED",
+    "confidence": 0.62,
+    "quality_status": "LOW_CONFIDENCE",
+    "observed_at": "2026-11-22T07:48:00Z"
+  }
+]

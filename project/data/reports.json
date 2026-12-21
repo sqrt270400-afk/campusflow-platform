@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "total_orders": 5,
+    "completed_orders": 1,
+    "active_suggestions": 3,
+    "data_origin": "SIMULATED"
+  },
+  "items": [
+    {
+      "report_type": "工单统计",
+      "source_label": "SIMULATED",
+      "total": 5,
+      "completed": 1,
+      "completion_rate": "20%"
+    },
+    {
+      "report_type": "观测统计",
+      "source_label": "SIMULATED",
+      "total": 6,
+      "average_confidence": "84%",
+      "low_confidence": 1
+    },
+    {
+      "report_type": "回放统计",
+      "source_label": "REPLAY",
+      "total": 3,
+      "cases": 3,
+      "assertions": 6
+    },
+    {
+      "report_type": "运营盘点",
+      "source_label": "REAL",
+      "total": 0,
+      "status": "NOT_MEASURED",
+      "note": "演示未接入真实运营数据"
+    }
+  ]
+}

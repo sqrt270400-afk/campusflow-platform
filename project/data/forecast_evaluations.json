@@ -1,0 +1,50 @@
+{
+  "SITE-01": {
+    "status": "PROTOTYPE",
+    "sample_count": 24,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-02": {
+    "status": "PROTOTYPE",
+    "sample_count": 21,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-03": {
+    "status": "PROTOTYPE",
+    "sample_count": 26,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-04": {
+    "status": "PROTOTYPE",
+    "sample_count": 18,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-05": {
+    "status": "PROTOTYPE",
+    "sample_count": 20,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-06": {
+    "status": "PROTOTYPE",
+    "sample_count": 22,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-07": {
+    "status": "PROTOTYPE",
+    "sample_count": 25,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  },
+  "SITE-08": {
+    "status": "PROTOTYPE",
+    "sample_count": 17,
+    "baseline": "historical-mean-v1",
+    "formal_passed": null
+  }
+}

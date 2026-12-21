@@ -1,0 +1,2 @@
+import{a as o}from"./domain-C8uuSB11.js";import{y as s,p as t,D as a,P as n,O as l,I as r,N as c,u as d}from"./element-Xzr_9Xf9.js";const m={key:0},y=s({__name:"StatusBadge",props:{label:{},tone:{default:"muted"},dot:{type:Boolean,default:!0}},setup(e){return(u,i)=>(t(),a("span",{class:n(["status-badge",`tone-${e.tone}`])},[e.dot?(t(),a("i",m)):l("",!0),r(c(d(o)(e.label)),1)],2))}});export{y as _};
+//# sourceMappingURL=StatusBadge.vue_vue_type_script_setup_true_lang-CojioidW.js.map

@@ -1,0 +1,10 @@
+{
+  "engine": "campusflow-vision-contour-v1.0",
+  "grid_scales": [48, 72, 96],
+  "stride_ratio": 0.5,
+  "edge_gradient_threshold": 26.0,
+  "saturation_threshold": 24.0,
+  "nms_iou_threshold": 0.35,
+  "max_candidates": 42,
+  "roi_vertical_band": [0.18, 0.94]
+}

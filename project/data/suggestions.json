@@ -1,0 +1,81 @@
+[
+  {
+    "id": "SUG-DEMO-001",
+    "status": "PENDING_REVIEW",
+    "source_site_id": "SITE-03",
+    "target_site_id": "SITE-04",
+    "quantity": 18,
+    "reason": "图书馆库存充裕，生活区早高峰前预计短缺。",
+    "parameter_version": "demo-rules-v1",
+    "valid_until": "2026-11-22T12:00:00Z",
+    "source_label": "SIMULATED",
+    "constraint_checks": [
+      {
+        "code": "ROUTE",
+        "label": "路线开放",
+        "status": "PASS",
+        "message": "模拟路线可用"
+      },
+      {
+        "code": "STOCK",
+        "label": "安全库存",
+        "status": "PASS",
+        "message": "调出后满足安全库存"
+      }
+    ],
+    "input_snapshot": {
+      "source_quantity": 118,
+      "target_quantity": 27
+    },
+    "parameter_snapshot": {
+      "min_transfer": 3,
+      "cooldown_minutes": 30
+    }
+  },
+  {
+    "id": "SUG-DEMO-002",
+    "status": "PENDING_REVIEW",
+    "source_site_id": "SITE-07",
+    "target_site_id": "SITE-08",
+    "quantity": 16,
+    "reason": "创新中心午间借用需求上升，实验楼可释放部分车辆。",
+    "parameter_version": "demo-rules-v1",
+    "valid_until": "2026-11-22T12:00:00Z",
+    "source_label": "SIMULATED",
+    "constraint_checks": [
+      {
+        "code": "CAPACITY",
+        "label": "人员与车辆能力",
+        "status": "PASS",
+        "message": "计划量未超过模拟运力"
+      }
+    ],
+    "input_snapshot": {
+      "source_quantity": 93,
+      "target_quantity": 19
+    }
+  },
+  {
+    "id": "SUG-DEMO-003",
+    "status": "PROPOSED",
+    "source_site_id": "SITE-01",
+    "target_site_id": "SITE-02",
+    "quantity": 10,
+    "reason": "平衡教学组团与东门之间的课间需求。",
+    "parameter_version": "demo-rules-v1",
+    "valid_until": "2026-11-22T12:00:00Z",
+    "source_label": "SIMULATED",
+    "constraint_checks": [
+      {
+        "code": "WEATHER",
+        "label": "天气输入",
+        "status": "NOT_MEASURED",
+        "message": "演示数据不包含天气实况"
+      }
+    ],
+    "input_snapshot": {
+      "source_quantity": 86,
+      "target_quantity": 34
+    }
+  }
+]

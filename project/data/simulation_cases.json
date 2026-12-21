@@ -1,0 +1,67 @@
+[
+  {
+    "id": "CASE-DEMO-01",
+    "name": "早高峰潮汐调拨",
+    "description": "模拟教学区向生活区的集中需求迁移，验证库存安全约束。",
+    "version": "demo-v1",
+    "speed": 2,
+    "seed": 101,
+    "source_label": "REPLAY",
+    "expected_assertions": [
+      "库存不出现负值",
+      "调拨需要独立验收"
+    ],
+    "events": [
+      {
+        "minute": 0,
+        "inflow": 20
+      },
+      {
+        "minute": 15,
+        "outflow": 35
+      }
+    ]
+  },
+  {
+    "id": "CASE-DEMO-02",
+    "name": "午间反向回流",
+    "description": "模拟午间车辆从生活区返回教学与图书区域的反向潮汐。",
+    "version": "demo-v1",
+    "speed": 2,
+    "seed": 202,
+    "source_label": "REPLAY",
+    "expected_assertions": [
+      "目标站不超容量",
+      "来源标签保持 REPLAY"
+    ],
+    "events": [
+      {
+        "minute": 0,
+        "inflow": 12
+      },
+      {
+        "minute": 20,
+        "outflow": 18
+      }
+    ]
+  },
+  {
+    "id": "CASE-DEMO-03",
+    "name": "低置信度观测降级",
+    "description": "模拟识别质量下降时保留原始观测并触发人工复核。",
+    "version": "demo-v1",
+    "speed": 1,
+    "seed": 303,
+    "source_label": "REPLAY",
+    "expected_assertions": [
+      "不直接覆盖运营库存",
+      "生成复核记录"
+    ],
+    "events": [
+      {
+        "minute": 0,
+        "quality_status": "LOW_CONFIDENCE"
+      }
+    ]
+  }
+]

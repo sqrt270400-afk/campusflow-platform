@@ -1,0 +1,133 @@
+{
+  "updated_at": "2026-11-22T08:00:00Z",
+  "metrics": [
+    {
+      "code": "API_AVAILABILITY",
+      "value": "99.95",
+      "unit": "%",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "TASK_BACKLOG",
+      "value": 4,
+      "unit": "单",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "CAMERA_ONLINE",
+      "value": "7/8",
+      "unit": "路",
+      "status": "MEDIUM",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "CAPTURE_FAILURES",
+      "value": 2,
+      "unit": "次",
+      "status": "MEDIUM",
+      "approval_status": "PENDING_APPROVAL",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "RECOGNITION_LATENCY",
+      "value": 820,
+      "unit": "ms",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "LOW_CONFIDENCE",
+      "value": 1,
+      "unit": "条",
+      "status": "MEDIUM",
+      "approval_status": "PENDING_APPROVAL",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "FORECAST_FAILURES",
+      "value": 0,
+      "unit": "次",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "WORKORDER_FAILURES",
+      "value": 0,
+      "unit": "次",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    },
+    {
+      "code": "REALTIME_CONNECTION",
+      "value": "ONLINE",
+      "unit": "",
+      "status": "NORMAL",
+      "approval_status": "APPROVED",
+      "updated_at": "2026-11-22T08:00:00Z"
+    }
+  ],
+  "technical_logs": [
+    {
+      "id": "TECH-DEMO-01",
+      "created_at": "2026-11-22T07:59:00Z",
+      "level": "INFO",
+      "message": "演示快照刷新完成",
+      "service": "demo-snapshot",
+      "correlation_id": "CORR-DEMO-001"
+    },
+    {
+      "id": "TECH-DEMO-02",
+      "created_at": "2026-11-22T07:57:00Z",
+      "level": "WARNING",
+      "message": "生活区观测数据过期",
+      "service": "vision-monitor",
+      "correlation_id": "CORR-DEMO-002"
+    }
+  ],
+  "business_logs": [
+    {
+      "id": "BIZ-DEMO-01",
+      "created_at": "2026-11-22T07:55:00Z",
+      "event_type": "WORKORDER_CREATED",
+      "message": "生活区调拨工单进入待派发",
+      "actor": "dispatcher",
+      "correlation_id": "CORR-DEMO-003"
+    },
+    {
+      "id": "BIZ-DEMO-02",
+      "created_at": "2026-11-22T07:50:00Z",
+      "event_type": "WORKORDER_ASSIGNED",
+      "message": "创新中心调拨工单已下发",
+      "actor": "dispatcher",
+      "correlation_id": "CORR-DEMO-004"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "AUD-DEMO-01",
+      "created_at": "2026-11-22T07:55:00Z",
+      "result": "SUCCESS",
+      "action": "CREATE_WORKORDER",
+      "actor_name": "dispatcher",
+      "object_id": "WO-DEMO-001",
+      "correlation_id": "CORR-DEMO-003"
+    },
+    {
+      "id": "AUD-DEMO-02",
+      "created_at": "2026-11-22T07:50:00Z",
+      "result": "SUCCESS",
+      "action": "ASSIGN_WORKORDER",
+      "actor_name": "dispatcher",
+      "object_id": "WO-DEMO-002",
+      "correlation_id": "CORR-DEMO-004"
+    }
+  ]
+}
